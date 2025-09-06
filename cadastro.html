@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Cliente - Mercado Tem-de-Tudo!</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="bg-primary text-white p-3">
+        <div class="container">
+            <h1>Mercado Tem-de-Tudo!</h1>
+            <nav>
+                <a href="index.html" class="text-white">Início</a> |
+                <a href="produtos.html" class="text-white">Produtos</a> |
+                <a href="cadastro.html" class="text-white">Cadastro</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container my-5">
+        <h2>Cadastro de Cliente</h2>
+        <p>Preencha os dados abaixo para se cadastrar no Mercado Tem-de-Tudo!</p>
+
+        <form class="row g-3">
+
+            <!-- Nome -->
+            <div class="col-md-6">
+                <label for="nome" class="form-label">Nome completo *</label>
+                <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <!-- CPF -->
+            <div class="col-md-6">
+                <label for="cpf" class="form-label">CPF *</label>
+                <input type="text" class="form-control" id="cpf" placeholder="000.000.000-00" required>
+            </div>
+
+            <!-- Endereço -->
+            <div class="col-12">
+                <label for="endereco" class="form-label">Endereço *</label>
+                <input type="text" class="form-control" id="endereco" placeholder="Rua, número, bairro, cidade" required>
+            </div>
+
+            <!-- Telefone -->
+            <div class="col-md-6">
+                <label for="telefone" class="form-label">Telefone *</label>
+                <input type="tel" class="form-control" id="telefone" placeholder="(xx) xxxxx-xxxx" required>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+                <label for="email" class="form-label">E-mail *</label>
+                <input type="email" class="form-control" id="email" placeholder="exemplo@email.com" required>
+            </div>
+
+            <!-- Sexo -->
+            <div class="col-md-6">
+                <label class="form-label d-block">Sexo *</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="sexo" id="sexoM" value="M" required>
+                    <label class="form-check-label" for="sexoM">Masculino</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="sexo" id="sexoF" value="F" required>
+                    <label class="form-check-label" for="sexoF">Feminino</label>
+                </div>
+            </div>
+
+            <!-- Idade -->
+            <div class="col-md-6">
+                <label for="idade" class="form-label">Idade *</label>
+                <input type="number" class="form-control" id="idade" min="1" max="120" placeholder="Digite sua idade" required>
+            </div>
+
+            <!-- Preferências -->
+            <div class="col-12">
+                <label class="form-label">Preferências de Contato</label><br>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="prefEmail" value="email">
+                    <label class="form-check-label" for="prefEmail">E-mail</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="prefTelefone" value="telefone">
+                    <label class="form-check-label" for="prefTelefone">Telefone</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="prefWhatsApp" value="whatsapp">
+                    <label class="form-check-label" for="prefWhatsApp">WhatsApp</label>
+                </div>
+            </div>
+
+            <!-- Senha -->
+            <div class="col-md-6">
+                <label for="senha" class="form-label">Senha *</label>
+                <input type="password" class="form-control" id="senha" placeholder="Crie uma senha" required>
+            </div>
+
+            <div class="col-md-6">
+                <label for="confirmarSenha" class="form-label">Confirmar Senha *</label>
+                <input type="password" class="form-control" id="confirmarSenha" placeholder="Repita a senha" required>
+            </div>
+
+            <!-- Botões -->
+            <div class="col-12">
+                <button type="submit" class="btn btn-success">Cadastrar</button>
+                <button type="reset" class="btn btn-secondary">Limpar</button>
+            </div>
+        </form>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-light text-center p-3">
+        <p>&copy; 2025 Mercado Tem-de-Tudo! - Todos os direitos reservados.</p>
+        <p>contatoexemplo@mercadotemdetudo.com</p> <!-- Email fictício -->
+        <p>(51) 98500-0000</p> <!-- Telefone fictício -->
+        <p>Rua Ficticia, 123 - Porto Alegre - RS</p> <!-- Endereço fictício -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

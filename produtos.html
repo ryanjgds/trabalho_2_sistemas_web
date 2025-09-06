@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercado Tem-de-Tudo!</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="bg-primary text-white p-3">
+        <div class="container">
+            <h1>Mercado Tem-de-Tudo!</h1>
+            <nav>
+                <a href="index.html" class="text-white">Início</a> |
+                <a href="produtos.html" class="text-white">Produtos</a> |
+                <a href="cadastro.html" class="text-white">Cadastro</a> <!-- Adicionado o link para cadastro -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <h2>Confira nossos Produtos</h2>
+
+        <!-- Frutas e verduras -->
+        <section class="my-4">
+            <h3>Frutas e Verduras</h3>
+            <div id="carouselFrutas" class="carousel slide" data-bs-ride="carousel"> <!-- Adicionado o carrossel -->
+                <div class="carousel-inner text-center">
+
+                    <div class="carousel-item active"> 
+                        <img src="img/maca.jpg" class="d-block mx-auto" alt="Maçã" width="200">
+                        <h5>Maçã Argentina</h5>
+                        <p><strong>R$ 10,99</strong></p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/alface.jpg" class="d-block mx-auto" alt="Alface" width="200">
+                        <h5>Alface Americana</h5>
+                        <p><strong>R$ 5,99</strong></p>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselFrutas" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselFrutas" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Alimentos não perecíveis -->
+        <section class="my-4">
+            <h3>Alimentos não perecíveis</h3>
+            <div id="carouselAlimentos" class="carousel slide" data-bs-ride="carousel"> <!-- Adicionado o carrossel -->
+                <div class="carousel-inner text-center">
+
+                    <div class="carousel-item active">
+                        <img src="img/arroz.jpg" class="d-block mx-auto" alt="Arroz Branco" width="200">
+                        <h5>Arroz Branco</h5>
+                        <p><strong>R$ 5,79</strong></p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/granola.jpg" class="d-block mx-auto" alt="Granola" width="200">
+                        <h5>Granola</h5>
+                        <p><strong>R$ 2,19</strong></p>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselAlimentos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselAlimentos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Higiene e Limpeza -->
+        <section class="my-4">
+            <h3>Produtos de Higiene e Limpeza</h3>
+            <div id="carouselHigiene" class="carousel slide" data-bs-ride="carousel"> <!-- Adicionado o carrossel -->
+                <div class="carousel-inner text-center">
+
+                    <div class="carousel-item active">
+                        <img src="img/desinfetante.jpg" class="d-block mx-auto" alt="Desinfetante" width="200">
+                        <h5>Desinfetante</h5>
+                        <p><strong>R$ 20,99</strong></p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/perfume.jpg" class="d-block mx-auto" alt="Perfume" width="200">
+                        <h5>Perfume</h5>
+                        <p><strong>R$ 50,19</strong></p>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHigiene" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselHigiene" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- Serviços -->
+        <h2>Serviços oferecidos:</h2>
+        <ul>
+            <li> Retirada local - <strong>Grátis </strong></li>
+            <li> Tele-Entrega - <strong>R$ 2,99 </strong></li>
+            <nav>
+                <a href="agendamento.html">Agendar serviço</a>
+            </nav>
+        </ul>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-light text-center p-3">
+        <p>&copy; 2025 Mercado Tem-de-Tudo! - Todos os direitos reservados.</p>
+        <p>contatoexemplo@mercadotemdetudo.com</p> <!-- Email fictício -->
+        <p>(51) 98500-0000</p> <!-- Telefone fictício -->
+        <p>Rua Ficticia, 123 - Porto Alegre - RS</p> <!-- Endereço fictício -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

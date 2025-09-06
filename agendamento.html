@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agendamento de Serviço - Mercado Tem-de-Tudo!</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="bg-primary text-white p-3">
+        <div class="container">
+            <h1>Mercado Tem-de-Tudo!</h1>
+            <nav>
+                <a href="index.html" class="text-white">Início</a> |
+                <a href="produtos.html" class="text-white">Produtos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container my-5">
+    <h2>Agendamento de Serviço</h2>
+    <p>Escolha a forma de retirada ou entrega e selecione a data e horário.</p>
+
+    <form class="row g-3" id="agendamentoForm">
+
+        <!-- Tipo de serviço -->
+        <div class="col-12">
+            <label class="form-label d-block">Tipo de Serviço *</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="servico" id="retirada" value="retirada" required>
+                <label class="form-check-label" for="retirada">Retirada no Local</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="servico" id="teleEntrega" value="teleEntrega" required>
+                <label class="form-check-label" for="teleEntrega">Tele-Entrega</label>
+            </div>
+        </div>
+
+        <!-- Endereço -->
+        <div class="col-12" id="enderecoContainer" style="display:none;">
+            <label for="endereco" class="form-label">Endereço *</label>
+            <input type="text" class="form-control" id="endereco" placeholder="Digite seu endereço">
+        </div>
+
+        <!-- Data do agendamento -->
+        <div class="col-md-6">
+            <label for="data" class="form-label">Data *</label>
+            <input type="date" class="form-control" id="data" required>
+        </div>
+
+        <!-- Horário do agendamento -->
+        <div class="col-md-6">
+            <label for="hora" class="form-label">Horário *</label>
+            <input type="time" class="form-control" id="hora" required>
+        </div>
+
+        <!-- Observações -->
+        <div class="col-12">
+            <label for="observacoes" class="form-label">Observações</label>
+            <textarea class="form-control" id="observacoes" rows="3" placeholder="Digite aqui alguma observação"></textarea>
+        </div>
+
+        <!-- Botões de Agendar e Limpar -->
+        <div class="col-12">
+            <button type="submit" class="btn btn-success">Agendar</button>
+            <button type="reset" class="btn btn-secondary">Limpar</button>
+        </div>
+
+    </form>
+</main>
+
+<script>
+    const retiradaRadio = document.getElementById('retirada');
+    const teleEntregaRadio = document.getElementById('teleEntrega');
+    const enderecoContainer = document.getElementById('enderecoContainer');
+    const enderecoInput = document.getElementById('endereco');
+
+    function toggleEndereco() {
+        if (teleEntregaRadio.checked) {
+            enderecoContainer.style.display = 'block';
+            enderecoInput.setAttribute('required', 'required');
+        } else {
+            enderecoContainer.style.display = 'none';
+            enderecoInput.removeAttribute('required');
+        }
+    }
+
+    retiradaRadio.addEventListener('change', toggleEndereco);
+    teleEntregaRadio.addEventListener('change', toggleEndereco);
+</script>
+
+
+    <!-- Rodapé -->
+    <footer class="bg-light text-center p-3">
+        <p>&copy; 2025 Mercado Tem-de-Tudo! - Todos os direitos reservados.</p>
+        <p>contatoexemplo@mercadotemdetudo.com</p> <!-- Email fictício -->
+        <p>(51) 98500-0000</p> <!-- Telefone fictício -->
+        <p>Rua Ficticia, 123 - Porto Alegre - RS</p> <!-- Endereço fictício -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
